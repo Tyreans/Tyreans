@@ -26,5 +26,12 @@
         "genre": "Art Pop",
         "url": "https://music.youtube.com/watch?v=xOazTYPrt64&si=JPBCei9qwP-Q3pp-&drli=1",
         "platform": "Youtube Music"
+    },
+    {
+        "title": "Nada",
+        "artist": "Zoe",
+        "genre": "No se",
+        "url": "https://music.youtube.com/watch?v=f8N4Nk-SYpI&si=QsJ9ayAscm9hMq-Y&drli=1",
+        "platform": "Youtube Music"
     }
 ]
