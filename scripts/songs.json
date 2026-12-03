@@ -12,12 +12,19 @@
         "genre": "J-Pop",
         "url": "https://music.youtube.com/watch?v=MymBg-mFaos",
         "platform": "Youtube Music"
-    }
+    },
     {
         "title": "Love Train",
         "artist": "The O'Jays",
         "genre": "Funk/Soul",
         "url": "https://music.youtube.com/watch?v=8_UA7EU0zos&si=ZWaeCKEyx1VwKpCL&drli=1",
+        "platform": "Youtube Music"
+    },
+    {
+        "title": "Somebody That I Used To Know (feat. Kimbra)",
+        "artist": "Gotye",
+        "genre": "Art Pop",
+        "url": "https://music.youtube.com/watch?v=xOazTYPrt64&si=JPBCei9qwP-Q3pp-&drli=1",
         "platform": "Youtube Music"
     }
 ]
