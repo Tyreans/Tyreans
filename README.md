@@ -157,11 +157,11 @@ Built with Bun, Elysia, Drizzle ORM, PostgreSQL, React, and Docker.
 <!-- ================================================================= -->
 <!-- MUSIC:START -->
 <p align="center">
-  <a href="https://music.youtube.com/watch?v=8_UA7EU0zos&si=ZWaeCKEyx1VwKpCL&drli=1" target="_blank">
-    <img src="https://img.shields.io/badge/Listening_Today-Love_Train--_The_O'Jays-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Love Train - The O'Jays" />
+  <a href="https://music.youtube.com/watch?v=xOazTYPrt64&si=JPBCei9qwP-Q3pp-&drli=1" target="_blank">
+    <img src="https://img.shields.io/badge/Listening_Today-Somebody_That_I_Used_To_Know_(feat._Kimbra)--_Gotye-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Somebody That I Used To Know (feat. Kimbra) - Gotye" />
   </a>
   <br /><br />
-  <a href="https://music.youtube.com/watch?v=8_UA7EU0zos&si=ZWaeCKEyx1VwKpCL&drli=1" target="_blank">
+  <a href="https://music.youtube.com/watch?v=xOazTYPrt64&si=JPBCei9qwP-Q3pp-&drli=1" target="_blank">
     <img src="assets/1013(1).gif" alt="Daily Soundtrack" width="380" />
   </a>
   <br />
